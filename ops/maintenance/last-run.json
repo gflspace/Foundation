@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-11-23T05:18:00Z",
-  "summary": "The website is healthy: all 5 key checks pass, email works, and the automatic site monitor passed all 26 checks this week. No new files were uploaded through Upload content and nothing changed on the website, so nothing was published and nothing is waiting for your approval.",
-  "nextRun": "2026-11-30T05:17:00Z",
+  "lastRun": "2026-11-30T05:18:00Z",
+  "summary": "The website is healthy: all 5 key checks pass, email works, and the automatic site monitor passed all 23 checks this week. No new files were uploaded through Upload content and nothing changed on the website, so nothing was published and nothing is waiting for your approval.",
+  "nextRun": "2026-12-07T05:17:00Z",
   "health": [
     {
       "name": "Status check (storage + email)",
@@ -74,8 +74,8 @@
     }
   ],
   "activity": {
-    "from": "2026-11-16T05:18:18.180Z",
-    "to": "2026-11-23T05:18:18.438Z",
+    "from": "2026-11-23T05:18:23.274Z",
+    "to": "2026-11-30T05:18:23.495Z",
     "groups": [
       {
         "category": "Photos",
@@ -115,9 +115,9 @@
     ]
   },
   "monitor": {
-    "from": "2026-11-16T05:18:00Z",
-    "to": "2026-11-23T05:18:00Z",
-    "runs": 26,
+    "from": "2026-11-23T05:18:00Z",
+    "to": "2026-11-30T05:18:00Z",
+    "runs": 23,
     "failed": 0,
     "openIssues": []
   },
@@ -125,6 +125,6 @@
   "pending": [],
   "published": [],
   "issues": [
-    "No new content for three weeks running. With Christmas outreach season coming, consider uploading photos or a short news item via the admin page → Upload content, then star it to approve."
+    "No new content for four weeks running. December is the Foundation's Christmas outreach month: photos, a short news item or an announcement uploaded via the admin page → Upload content (then starred) would show visitors the work is ongoing."
   ]
 }
