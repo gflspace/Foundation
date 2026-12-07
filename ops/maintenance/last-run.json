@@ -1,14 +1,14 @@
 {
-  "lastRun": "2026-11-30T05:18:00Z",
-  "summary": "The website is healthy: all 5 key checks pass, email works, and the automatic site monitor passed all 23 checks this week. No new files were uploaded through Upload content and nothing changed on the website, so nothing was published and nothing is waiting for your approval.",
-  "nextRun": "2026-12-07T05:17:00Z",
+  "lastRun": "2026-12-07T05:18:00Z",
+  "summary": "The website is healthy: all 5 key checks pass, email works, and the automatic site monitor passed all 17 checks this week. No new files were uploaded through Upload content and nothing changed on the website, so nothing was published and nothing is waiting for your approval.",
+  "nextRun": "2026-12-14T05:17:00Z",
   "health": [
     {
       "name": "Status check (storage + email)",
       "url": "https://www.syndyemadefoundation.org/api/health",
       "ok": true,
       "status": 200,
-      "detail": "storage and email both OK"
+      "detail": "storage and email both OK (the app had just restarted)"
     },
     {
       "name": "Homepage (English)",
@@ -74,8 +74,8 @@
     }
   ],
   "activity": {
-    "from": "2026-11-23T05:18:23.274Z",
-    "to": "2026-11-30T05:18:23.495Z",
+    "from": "2026-11-30T05:18:33.096Z",
+    "to": "2026-12-07T05:18:33.137Z",
     "groups": [
       {
         "category": "Photos",
@@ -115,9 +115,9 @@
     ]
   },
   "monitor": {
-    "from": "2026-11-23T05:18:00Z",
-    "to": "2026-11-30T05:18:00Z",
-    "runs": 23,
+    "from": "2026-11-30T05:18:00Z",
+    "to": "2026-12-07T05:18:00Z",
+    "runs": 17,
     "failed": 0,
     "openIssues": []
   },
@@ -125,6 +125,6 @@
   "pending": [],
   "published": [],
   "issues": [
-    "No new content for four weeks running. December is the Foundation's Christmas outreach month: photos, a short news item or an announcement uploaded via the admin page → Upload content (then starred) would show visitors the work is ongoing."
+    "No new content for five weeks running. If the Foundation holds a Christmas outreach this year, photos, a short news item or an announcement uploaded via the admin page → Upload content (then starred) would show visitors the work continues."
   ]
 }
