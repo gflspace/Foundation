@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-14T05:18:00Z",
-  "summary": "The website is healthy: all 5 key checks pass, email works, and the automatic site monitor passed all 14 checks this week. No new files were uploaded through Upload content and nothing changed on the website, so nothing was published and nothing is waiting for your approval.",
-  "nextRun": "2026-12-21T05:17:00Z",
+  "lastRun": "2026-12-21T05:18:00Z",
+  "summary": "The website is healthy: all 5 key checks pass, email works, and the automatic site monitor passed all 29 checks this week. No new files were uploaded through Upload content and nothing changed on the website, so nothing was published and nothing is waiting for your approval.",
+  "nextRun": "2026-12-28T05:17:00Z",
   "health": [
     {
       "name": "Status check (storage + email)",
@@ -74,8 +74,8 @@
     }
   ],
   "activity": {
-    "from": "2026-12-07T05:18:23.422Z",
-    "to": "2026-12-14T05:18:23.475Z",
+    "from": "2026-12-14T05:17:54.249Z",
+    "to": "2026-12-21T05:17:54.292Z",
     "groups": [
       {
         "category": "Photos",
@@ -115,9 +115,9 @@
     ]
   },
   "monitor": {
-    "from": "2026-12-07T05:18:00Z",
-    "to": "2026-12-14T05:18:00Z",
-    "runs": 14,
+    "from": "2026-12-14T05:18:00Z",
+    "to": "2026-12-21T05:18:00Z",
+    "runs": 29,
     "failed": 0,
     "openIssues": []
   },
@@ -125,7 +125,7 @@
   "pending": [],
   "published": [],
   "issues": [
-    "Minor: two weeks running, the website had only just started when it was checked, which suggests Hostinger pauses it when nobody visits for a while. The first visitor after a quiet spell may wait a few seconds for the page. Tech Support can look at Hostinger's settings for this; no action needed from you.",
-    "No new content for six weeks running. Photos, a short news item or an announcement uploaded via the admin page → Upload content (then starred) keep the website current."
+    "For Tech Support: for the third Monday running (7, 14 and 21 December) the website had only just started when first checked, so Hostinger appears to pause it when idle. Visitors after a quiet spell may wait a few seconds for the first page. Worth checking the Node.js app settings in hPanel. No action needed from the admin.",
+    "No new content for seven weeks running. Photos, a short news item or an announcement uploaded via the admin page → Upload content (then starred) keep the website current."
   ]
 }
